@@ -48,7 +48,7 @@ localização:   Brasil
 foco:          produtos web · mobile · desktop
 entregues:     50+ projetos em produção
 método:        arquitetura minha · IA como motor de execução
-status:        ONLINE — aceitando novos projetos
+status:        ONLINE · aceitando novos projetos
 ```
 
 Construo e entrego **produtos completos de software**: plataformas SaaS, ferramentas internas, apps mobile e desktop. Trabalho com clientes reais que pagam de verdade, usando desenvolvimento com IA pra entregar em dias o que levaria meses.
@@ -71,63 +71,66 @@ Uso IA como **acelerador, não como muleta**. Toda decisão de arquitetura é mi
 
 </div>
 
-**◢ Núcleo — uso em todo projeto**
-
-![Next.js](https://img.shields.io/badge/Next.js_16-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=0D1117)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117)
-![Tailwind](https://img.shields.io/badge/Tailwind_v4-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=FF2E97&labelColor=0D1117)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-0D1117?style=for-the-badge&logo=shadcnui&logoColor=E6F9FF&labelColor=0D1117)
-
-**◢ Dados & Backend**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0D1117)
-![Prisma](https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=00F0FF&labelColor=0D1117)
-![Drizzle](https://img.shields.io/badge/Drizzle_ORM-0D1117?style=for-the-badge&logo=drizzle&logoColor=C5F74F&labelColor=0D1117)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E&labelColor=0D1117)
-![Neon](https://img.shields.io/badge/Neon-0D1117?style=for-the-badge&logo=postgresql&logoColor=00E599&labelColor=0D1117)
-![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57&labelColor=0D1117)
-![Zod](https://img.shields.io/badge/Zod-0D1117?style=for-the-badge&logo=zod&logoColor=3E67B1&labelColor=0D1117)
-
-**◢ Integrações & Serviços**
-
-![Better Auth](https://img.shields.io/badge/Better_Auth-0D1117?style=for-the-badge&logo=auth0&logoColor=E6F9FF&labelColor=0D1117)
-![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-0D1117?style=for-the-badge&logo=mercadopago&logoColor=00B1EA&labelColor=0D1117)
-![Resend](https://img.shields.io/badge/Resend-0D1117?style=for-the-badge&logo=resend&logoColor=E6F9FF&labelColor=0D1117)
-![Pusher](https://img.shields.io/badge/Pusher-0D1117?style=for-the-badge&logo=pusher&logoColor=A97BFF&labelColor=0D1117)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=E6F9FF&labelColor=0D1117)
-
-**◢ Mobile · Desktop · Automação**
-
-![Expo](https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=E6F9FF&labelColor=0D1117)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117)
-![Tauri](https://img.shields.io/badge/Tauri-0D1117?style=for-the-badge&logo=tauri&logoColor=FFC131&labelColor=0D1117)
-![Playwright](https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=2EAD33&labelColor=0D1117)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=0D1117)
+<table width="100%">
+<tr>
+<td width="24%" valign="middle"><b>◢ Núcleo</b><br><sub>uso em todo projeto</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/Next.js_16-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=0D1117" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_v4-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117" alt="Tailwind" />
+<img src="https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=FF2E97&labelColor=0D1117" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-0D1117?style=for-the-badge&logo=shadcnui&logoColor=E6F9FF&labelColor=0D1117" alt="shadcn/ui" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>◢ Dados & Backend</b><br><sub>banco, ORM e validação</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0D1117" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=00F0FF&labelColor=0D1117" alt="Prisma" />
+<img src="https://img.shields.io/badge/Drizzle_ORM-0D1117?style=for-the-badge&logo=drizzle&logoColor=C5F74F&labelColor=0D1117" alt="Drizzle" />
+<img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E&labelColor=0D1117" alt="Supabase" />
+<img src="https://img.shields.io/badge/Neon-0D1117?style=for-the-badge&logo=postgresql&logoColor=00E599&labelColor=0D1117" alt="Neon" />
+<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57&labelColor=0D1117" alt="SQLite" />
+<img src="https://img.shields.io/badge/Zod-0D1117?style=for-the-badge&logo=zod&logoColor=3E67B1&labelColor=0D1117" alt="Zod" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>◢ Integrações</b><br><sub>auth, pagamento e deploy</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/Better_Auth-0D1117?style=for-the-badge&logo=auth0&logoColor=E6F9FF&labelColor=0D1117" alt="Better Auth" />
+<img src="https://img.shields.io/badge/Mercado_Pago-0D1117?style=for-the-badge&logo=mercadopago&logoColor=00B1EA&labelColor=0D1117" alt="Mercado Pago" />
+<img src="https://img.shields.io/badge/Resend-0D1117?style=for-the-badge&logo=resend&logoColor=E6F9FF&labelColor=0D1117" alt="Resend" />
+<img src="https://img.shields.io/badge/Pusher-0D1117?style=for-the-badge&logo=pusher&logoColor=A97BFF&labelColor=0D1117" alt="Pusher" />
+<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=E6F9FF&labelColor=0D1117" alt="Vercel" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>◢ Multiplataforma</b><br><sub>mobile · desktop · automação</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=E6F9FF&labelColor=0D1117" alt="Expo" />
+<img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117" alt="React Native" />
+<img src="https://img.shields.io/badge/Tauri-0D1117?style=for-the-badge&logo=tauri&logoColor=FFC131&labelColor=0D1117" alt="Tauri" />
+<img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=2EAD33&labelColor=0D1117" alt="Playwright" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=0D1117" alt="Python" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>◢ Ferramentas</b><br><sub>dia a dia de trabalho</sub></td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=D97757&labelColor=0D1117" alt="Claude Code" />
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0D1117" alt="VS Code" />
+<img src="https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=0D1117" alt="Figma" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF&labelColor=0D1117" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Obsidian-0D1117?style=for-the-badge&logo=obsidian&logoColor=7C3AED&labelColor=0D1117" alt="Obsidian" />
+<img src="https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=E6F9FF&labelColor=0D1117" alt="Notion" />
+<img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=0D1117" alt="Cloudflare" />
+</td>
+</tr>
+</table>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
-</div>
-
-<!-- ─────────────────────────  FERRAMENTAS  ───────────────────────── -->
-
-## ◤ FERRAMENTAS DE TRABALHO
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,github,git,figma,notion,powershell,npm,cloudflare&theme=dark&perline=8" alt="ferramentas" />
-
-<br><br>
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=D97757&labelColor=0D1117)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0D1117)
-![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=0D1117)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF&labelColor=0D1117)
-![Obsidian](https://img.shields.io/badge/Obsidian-0D1117?style=for-the-badge&logo=obsidian&logoColor=7C3AED&labelColor=0D1117)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
-
 </div>
 
 <!-- ─────────────────────────  PROJETOS  ───────────────────────── -->
@@ -259,16 +262,10 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img width="49%" src="https://gh-readme-stats.vercel.app/api?username=joaomanfre3&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&custom_title=SYSTEM%20STATS&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=1B3A44&border_radius=12" alt="stats" />
-<img width="49%" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=joaomanfre3&layout=compact&langs_count=8&custom_title=LINGUAGENS&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=1B3A44&border_radius=12" alt="linguagens" />
+<img height="196" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=joaomanfre3&layout=compact&langs_count=8&custom_title=LINGUAGENS&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=1B3A44&border_radius=12" alt="linguagens" />
+<img height="180" src="https://streak-stats.demolab.com?user=joaomanfre3&background=0D1117&border=1B3A44&stroke=1B3A44&ring=00F0FF&fire=FF2E97&currStreakNum=E6F9FF&currStreakLabel=00F0FF&sideNums=C9D1D9&sideLabels=8B98A5&dates=6E7681&border_radius=12" alt="streak" />
 
 <br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=joaomanfre3&background=0D1117&border=1B3A44&stroke=1B3A44&ring=00F0FF&fire=FF2E97&currStreakNum=E6F9FF&currStreakLabel=00F0FF&sideNums=C9D1D9&sideLabels=8B98A5&dates=6E7681&border_radius=12" alt="streak" />
-
-<br><br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=joaomanfre3&custom_title=ATIVIDADE%20%C2%B7%20%C3%9ALTIMOS%2031%20DIAS&bg_color=0D1117&color=00F0FF&title_color=00F0FF&line=FF2E97&point=E6F9FF&area=true&area_color=164E63&border_color=1B3A44&radius=12" alt="grafico de atividade" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
@@ -280,7 +277,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img width="100%" src="https://github-trophies.vercel.app/?username=joaomanfre3&theme=radical&no-frame=true&no-bg=true&column=4&row=2&margin-w=10&margin-h=10" alt="trofeus" />
+<img width="100%" src="https://github-trophies.vercel.app/?username=joaomanfre3&theme=radical&no-frame=true&column=6&row=1&margin-w=10&margin-h=10" alt="trofeus" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
@@ -328,7 +325,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BE1D74,35:5B21B6,65:0E4B5E,100:0D1117&height=160&section=footer&text=%3C%20sistema%20em%20execu%C3%A7%C3%A3o%20%2F%3E&fontSize=22&fontColor=E6F9FF&fontAlignY=72&animation=fadeIn" width="100%" alt="rodape" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BE1D74,35:5B21B6,65:0E4B5E,100:0D1117&height=160&section=footer&text=sistema%20em%20execu%C3%A7%C3%A3o&fontSize=22&fontColor=E6F9FF&fontAlignY=72&animation=fadeIn" width="100%" alt="rodape" />
 
 <sub><b>João Victor Manfre</b> · construído com Markdown, SVG e uma quantidade questionável de café ☕</sub>
 
