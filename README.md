@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════
      JOÃO VICTOR MANFRE · PROFILE README
-     Sistema visual: dark / neon cyan + magenta / cyberpunk-JARVIS
+     Sistema visual: dark / azul elétrico + índigo / tech minimal
      ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:0E4B5E,65:5B21B6,100:BE1D74&height=250&section=header&text=JO%C3%83O%20MANFRE&fontSize=62&fontColor=E6F9FF&fontAlignY=36&desc=%E2%9A%A1%20AI-AUGMENTED%20FULLSTACK%20DEVELOPER&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=250&section=header&text=JO%C3%83O%20MANFRE&fontSize=62&fontColor=E2E8F0&fontAlignY=36&desc=%E2%9A%A1%20AI-AUGMENTED%20FULLSTACK%20DEVELOPER&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="banner" />
 
 </div>
 
@@ -24,16 +24,16 @@ $ ./initialize --profile joaomanfre3 --mode production
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=900&color=00F0FF&center=true&vCenter=true&width=900&height=80&lines=%3E+AI-Augmented+Fullstack+Developer;%3E+50%2B+projetos+entregues+em+produ%C3%A7%C3%A3o;%3E+Software+real+para+clientes+reais;%3E+IA+como+motor+de+execu%C3%A7%C3%A3o" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=900&color=38BDF8&center=true&vCenter=true&width=900&height=80&lines=%3E+AI-Augmented+Fullstack+Developer;%3E+50%2B+projetos+entregues+em+produ%C3%A7%C3%A3o;%3E+Software+real+para+clientes+reais;%3E+IA+como+motor+de+execu%C3%A7%C3%A3o" alt="typing" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=joaomanfre3&style=for-the-badge&color=00F0FF&label=VISITANTES" alt="visitantes" />
-<a href="https://github.com/joaomanfre3?tab=followers"><img src="https://img.shields.io/github/followers/joaomanfre3?style=for-the-badge&color=FF2E97&labelColor=0D1117&logo=github&logoColor=00F0FF&label=SEGUIDORES" alt="seguidores" /></a>
-<img src="https://img.shields.io/badge/PROJETOS-50%2B-7C3AED?style=for-the-badge&labelColor=0D1117" alt="projetos" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" alt="status" />
+<img src="https://komarev.com/ghpvc/?username=joaomanfre3&style=for-the-badge&color=38BDF8&label=VISITANTES" alt="visitantes" />
+<a href="https://github.com/joaomanfre3?tab=followers"><img src="https://img.shields.io/github/followers/joaomanfre3?style=for-the-badge&color=818CF8&labelColor=0D1117&logo=github&logoColor=38BDF8&label=SEGUIDORES" alt="seguidores" /></a>
+<img src="https://img.shields.io/badge/PROJETOS-50%2B-3B82F6?style=for-the-badge&labelColor=0D1117" alt="projetos" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-34D399?style=for-the-badge&labelColor=0D1117" alt="status" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
 </div>
 
@@ -58,7 +58,7 @@ Uso IA como **acelerador, não como muleta**. Toda decisão de arquitetura é mi
 > Todo projeto no meu portfólio tem **usuários reais, pagamentos reais ou impacto real de negócio.**
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 </div>
 
 <!-- ─────────────────────────  TECH STACK  ───────────────────────── -->
@@ -75,19 +75,19 @@ Uso IA como **acelerador, não como muleta**. Toda decisão de arquitetura é mi
 <tr>
 <td width="24%" valign="middle"><b>◢ Núcleo</b><br><sub>uso em todo projeto</sub></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Next.js_16-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117" alt="Next.js" />
+<img src="https://img.shields.io/badge/Next.js_16-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117" alt="Next.js" />
 <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=0D1117" alt="TypeScript" />
 <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117" alt="React" />
 <img src="https://img.shields.io/badge/Tailwind_v4-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117" alt="Tailwind" />
-<img src="https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=FF2E97&labelColor=0D1117" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/shadcn%2Fui-0D1117?style=for-the-badge&logo=shadcnui&logoColor=E6F9FF&labelColor=0D1117" alt="shadcn/ui" />
+<img src="https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=818CF8&labelColor=0D1117" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/shadcn%2Fui-0D1117?style=for-the-badge&logo=shadcnui&logoColor=E2E8F0&labelColor=0D1117" alt="shadcn/ui" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><b>◢ Dados & Backend</b><br><sub>banco, ORM e validação</sub></td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0D1117" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=00F0FF&labelColor=0D1117" alt="Prisma" />
+<img src="https://img.shields.io/badge/Prisma-0D1117?style=for-the-badge&logo=prisma&logoColor=38BDF8&labelColor=0D1117" alt="Prisma" />
 <img src="https://img.shields.io/badge/Drizzle_ORM-0D1117?style=for-the-badge&logo=drizzle&logoColor=C5F74F&labelColor=0D1117" alt="Drizzle" />
 <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E&labelColor=0D1117" alt="Supabase" />
 <img src="https://img.shields.io/badge/Neon-0D1117?style=for-the-badge&logo=postgresql&logoColor=00E599&labelColor=0D1117" alt="Neon" />
@@ -98,17 +98,17 @@ Uso IA como **acelerador, não como muleta**. Toda decisão de arquitetura é mi
 <tr>
 <td width="24%" valign="middle"><b>◢ Integrações</b><br><sub>auth, pagamento e deploy</sub></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Better_Auth-0D1117?style=for-the-badge&logo=auth0&logoColor=E6F9FF&labelColor=0D1117" alt="Better Auth" />
+<img src="https://img.shields.io/badge/Better_Auth-0D1117?style=for-the-badge&logo=auth0&logoColor=E2E8F0&labelColor=0D1117" alt="Better Auth" />
 <img src="https://img.shields.io/badge/Mercado_Pago-0D1117?style=for-the-badge&logo=mercadopago&logoColor=00B1EA&labelColor=0D1117" alt="Mercado Pago" />
-<img src="https://img.shields.io/badge/Resend-0D1117?style=for-the-badge&logo=resend&logoColor=E6F9FF&labelColor=0D1117" alt="Resend" />
+<img src="https://img.shields.io/badge/Resend-0D1117?style=for-the-badge&logo=resend&logoColor=E2E8F0&labelColor=0D1117" alt="Resend" />
 <img src="https://img.shields.io/badge/Pusher-0D1117?style=for-the-badge&logo=pusher&logoColor=A97BFF&labelColor=0D1117" alt="Pusher" />
-<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=E6F9FF&labelColor=0D1117" alt="Vercel" />
+<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=E2E8F0&labelColor=0D1117" alt="Vercel" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><b>◢ Multiplataforma</b><br><sub>mobile · desktop · automação</sub></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=E6F9FF&labelColor=0D1117" alt="Expo" />
+<img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=E2E8F0&labelColor=0D1117" alt="Expo" />
 <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117" alt="React Native" />
 <img src="https://img.shields.io/badge/Tauri-0D1117?style=for-the-badge&logo=tauri&logoColor=FFC131&labelColor=0D1117" alt="Tauri" />
 <img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=2EAD33&labelColor=0D1117" alt="Playwright" />
@@ -122,15 +122,15 @@ Uso IA como **acelerador, não como muleta**. Toda decisão de arquitetura é mi
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0D1117" alt="VS Code" />
 <img src="https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=0D1117" alt="Figma" />
 <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF&labelColor=0D1117" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Obsidian-0D1117?style=for-the-badge&logo=obsidian&logoColor=7C3AED&labelColor=0D1117" alt="Obsidian" />
-<img src="https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=E6F9FF&labelColor=0D1117" alt="Notion" />
+<img src="https://img.shields.io/badge/Obsidian-0D1117?style=for-the-badge&logo=obsidian&logoColor=3B82F6&labelColor=0D1117" alt="Obsidian" />
+<img src="https://img.shields.io/badge/Notion-0D1117?style=for-the-badge&logo=notion&logoColor=E2E8F0&labelColor=0D1117" alt="Notion" />
 <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=0D1117" alt="Cloudflare" />
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 </div>
 
 <!-- ─────────────────────────  PROJETOS  ───────────────────────── -->
@@ -158,7 +158,7 @@ Robô em **Playwright** que cria modelos de frete na Amazon Seller Central autom
 
 Agendamento pra salão e clínica: serviço, profissional, horário e confirmação no WhatsApp. **Template comercial.**
 
-![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
+![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117)
 ![TS](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0D1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
 
@@ -173,7 +173,7 @@ Agendamento pra salão e clínica: serviço, profissional, horário e confirmaç
 
 Cardápio de restaurante com carrinho e pedido direto pelo WhatsApp. **Template comercial.**
 
-![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
+![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117)
 ![TS](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0D1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind_v4-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
 
@@ -186,7 +186,7 @@ Cardápio de restaurante com carrinho e pedido direto pelo WhatsApp. **Template 
 
 Vitrine de e-commerce com filtros, carrinho e orçamento pelo WhatsApp. **Template comercial.**
 
-![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
+![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117)
 ![TS](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0D1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind_v4-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
 
@@ -201,7 +201,7 @@ Vitrine de e-commerce com filtros, carrinho e orçamento pelo WhatsApp. **Templa
 
 Kanban com drag-and-drop nativo: colunas e cartões arrastáveis, funciona offline.
 
-![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
+![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117)
 ![TS](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0D1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind_v4-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
 
@@ -214,7 +214,7 @@ Kanban com drag-and-drop nativo: colunas e cartões arrastáveis, funciona offli
 
 Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
-![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=00F0FF&labelColor=0D1117)
+![Next](https://img.shields.io/badge/Next.js_16-0D1117?style=flat-square&logo=nextdotjs&logoColor=38BDF8&labelColor=0D1117)
 ![TS](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0D1117)
 ![Tailwind](https://img.shields.io/badge/Tailwind_v4-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=0D1117)
 
@@ -228,7 +228,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 **[`◢ VER TODOS OS 50+ REPOSITÓRIOS ◣`](https://github.com/joaomanfre3?tab=repositories)**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
 </div>
 
@@ -253,7 +253,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 ```
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 </div>
 
 <!-- ─────────────────────────  MÉTRICAS  ───────────────────────── -->
@@ -262,12 +262,12 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img height="196" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=joaomanfre3&layout=compact&langs_count=8&custom_title=LINGUAGENS&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=FF2E97&border_color=1B3A44&border_radius=12" alt="linguagens" />
-<img height="180" src="https://streak-stats.demolab.com?user=joaomanfre3&background=0D1117&border=1B3A44&stroke=1B3A44&ring=00F0FF&fire=FF2E97&currStreakNum=E6F9FF&currStreakLabel=00F0FF&sideNums=C9D1D9&sideLabels=8B98A5&dates=6E7681&border_radius=12" alt="streak" />
+<img height="196" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=joaomanfre3&layout=compact&langs_count=8&custom_title=LINGUAGENS&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=818CF8&border_color=1E293B&border_radius=12" alt="linguagens" />
+<img height="180" src="https://streak-stats.demolab.com?user=joaomanfre3&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakNum=E2E8F0&currStreakLabel=38BDF8&sideNums=C9D1D9&sideLabels=8B98A5&dates=6E7681&border_radius=12" alt="streak" />
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
 </div>
 
@@ -277,9 +277,9 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img width="100%" src="https://github-trophies.vercel.app/?username=joaomanfre3&theme=radical&no-frame=true&column=6&row=1&margin-w=10&margin-h=10" alt="trofeus" />
+<img width="100%" src="https://github-trophies.vercel.app/?username=joaomanfre3&theme=darkhub&no-frame=true&column=6&row=1&margin-w=10&margin-h=10" alt="trofeus" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
 </div>
 
@@ -295,7 +295,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
   <img width="100%" alt="snake devorando as contribuicoes" src="https://raw.githubusercontent.com/joaomanfre3/joaomanfre3/output/snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:00F0FF,50:7C3AED,75:FF2E97,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:38BDF8,50:3B82F6,75:818CF8,100:0D1117&height=3&section=header" width="100%" alt="divisor" />
 
 </div>
 
@@ -306,18 +306,18 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 <div align="center">
 
 <a href="mailto:joaomanfre3@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-joaomanfre3%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=FF2E97&labelColor=0D1117" alt="email" />
+  <img src="https://img.shields.io/badge/EMAIL-joaomanfre3%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=818CF8&labelColor=0D1117" alt="email" />
 </a>
 <a href="https://instagram.com/joaomanfre_">
   <img src="https://img.shields.io/badge/INSTAGRAM-%40joaomanfre__-0D1117?style=for-the-badge&logo=instagram&logoColor=E1306C&labelColor=0D1117" alt="instagram" />
 </a>
 <a href="https://github.com/joaomanfre3">
-  <img src="https://img.shields.io/badge/GITHUB-joaomanfre3-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117" alt="github" />
+  <img src="https://img.shields.io/badge/GITHUB-joaomanfre3-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="github" />
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=FF2E97&center=true&vCenter=true&width=800&height=50&lines=Tem+um+projeto+em+mente%3F+Chama.;Do+brief+ao+deploy%2C+em+dias+-+n%C3%A3o+em+meses." alt="cta" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=818CF8&center=true&vCenter=true&width=800&height=50&lines=Tem+um+projeto+em+mente%3F+Chama.;Do+brief+ao+deploy%2C+em+dias+-+n%C3%A3o+em+meses." alt="cta" />
 
 </div>
 
@@ -325,7 +325,7 @@ Marcador rápido pra mesa do bar. Offline, sem cadastro, direto ao ponto.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BE1D74,35:5B21B6,65:0E4B5E,100:0D1117&height=160&section=footer&text=sistema%20em%20execu%C3%A7%C3%A3o&fontSize=22&fontColor=E6F9FF&fontAlignY=72&animation=fadeIn" width="100%" alt="rodape" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:1D4ED8,100:0F172A&height=160&section=footer&text=sistema%20em%20execu%C3%A7%C3%A3o&fontSize=22&fontColor=E2E8F0&fontAlignY=72&animation=fadeIn" width="100%" alt="rodape" />
 
 <sub><b>João Victor Manfre</b> · construído com Markdown, SVG e uma quantidade questionável de café ☕</sub>
 
